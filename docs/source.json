@@ -1,0 +1,25 @@
+{
+  "id": 24578855,
+  "title": "Joint cofactor signs in prime-factor windows on consecutive integers",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578855",
+  "conceptdoi": "10.5281/zenodo.24578854",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Joint_Cofactor_Signs.pdf",
+      "url": "https://zenodo.org/api/records/24578855/files/Joint_Cofactor_Signs.pdf/content",
+      "size": 745774,
+      "checksum": "md5:0c701cdcba08caa0806011529211039a",
+      "sha256": "7c53f0faece59aa9fa8ead4fa864c9e812fe623355ddb5ffb547826bcc5981b9"
+    },
+    {
+      "filename": "Joint_Cofactor_Signs_sources.zip",
+      "url": "https://zenodo.org/api/records/24578855/files/Joint_Cofactor_Signs_sources.zip/content",
+      "size": 62245,
+      "checksum": "md5:d4ff479a13ce735c4357617178c8c29e",
+      "sha256": "a7bc0a23484b4f17ad594dd8646100a381b2db8530f7b345e89944eef241447a"
+    }
+  ]
+}

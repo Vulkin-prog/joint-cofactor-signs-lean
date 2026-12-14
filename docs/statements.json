@@ -1,0 +1,298 @@
+[
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/main.tex",
+    "start": 61,
+    "end": 69,
+    "labels": [
+      "th:main",
+      "eq:four"
+    ],
+    "caption": "Separate observations",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "fe8df7dbf6ead48697821a2ca4fa8c7ae4f7006a5a08e88f9f8c2be83e3a4523"
+  },
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/main.tex",
+    "start": 72,
+    "end": 79,
+    "labels": [
+      "th:disclosure"
+    ],
+    "caption": "Partial disclosure",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 2,
+    "number": "Theorem 1.2",
+    "sha256": "8b27211a22dbef44fe364800e3ee7dbdb1678e57362a4bf21cca81375b754139"
+  },
+  {
+    "env": "proposition",
+    "source": "Joint_Cofactor_Signs_sources/mass.tex",
+    "start": 9,
+    "end": 17,
+    "labels": [
+      "prop:mass",
+      "eq:disp"
+    ],
+    "caption": "Physical dispersion",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 3,
+    "number": "Proposition 2.1",
+    "sha256": "86261a03dc5965f1f4d27b89d3737452b0d9769d56fc2a0f429d86692847d467"
+  },
+  {
+    "env": "lemma",
+    "source": "Joint_Cofactor_Signs_sources/mass.tex",
+    "start": 21,
+    "end": 36,
+    "labels": [
+      "lem:roughmod"
+    ],
+    "caption": "Dispersion for rough moduli",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 4,
+    "number": "Lemma 2.2",
+    "sha256": "f45249456058c5d0b76564c158e223accd03c355e2a4f658bf69e04b34ee01df"
+  },
+  {
+    "env": "lemma",
+    "source": "Joint_Cofactor_Signs_sources/graph.tex",
+    "start": 7,
+    "end": 31,
+    "labels": [
+      "lem:numerical-phases",
+      "eq:word-phase"
+    ],
+    "caption": "Numerical phases in a path expansion",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 6,
+    "number": "Lemma 3.1",
+    "sha256": "f3a08ed42e16ecbdb44c7d0fc8abf97395ca7303a1cdbe1dfd39b16b3a7c4de7"
+  },
+  {
+    "env": "lemma",
+    "source": "Joint_Cofactor_Signs_sources/graph.tex",
+    "start": 82,
+    "end": 88,
+    "labels": [
+      "lem:graph"
+    ],
+    "caption": "Marked graph transfer",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 7,
+    "number": "Lemma 3.2",
+    "sha256": "42eea0a4dbefbd0d537578a69f238790d4e1946b59bd03772111ddf55a9ad17b"
+  },
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/graph.tex",
+    "start": 172,
+    "end": 180,
+    "labels": [
+      "th:free"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 9,
+    "number": "Theorem 3.3",
+    "sha256": "86c6ad6fe1eac75d8b22be69e4b07d73d8830c68e51946f3c69559dd1c166a62"
+  },
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/fibres.tex",
+    "start": 3,
+    "end": 5,
+    "labels": [
+      "th:fibres"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:four"
+    ],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 10,
+    "number": "Theorem 4.1",
+    "sha256": "97520643d54a537177bae08c38cf3ddf726975d5caeaa223cf5b9649990e7ad9"
+  },
+  {
+    "env": "proposition",
+    "source": "Joint_Cofactor_Signs_sources/windows.tex",
+    "start": 3,
+    "end": 9,
+    "labels": [
+      "prop:many"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:four"
+    ],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 12,
+    "number": "Proposition 4.2",
+    "sha256": "3dda46a6eeab077e61307f2a9a00526612645e2f083c67a0582bf4e94c20de33"
+  },
+  {
+    "env": "proposition",
+    "source": "Joint_Cofactor_Signs_sources/observations.tex",
+    "start": 26,
+    "end": 32,
+    "labels": [
+      "prop:quot"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 13,
+    "number": "Proposition 4.3",
+    "sha256": "ce1849eb26a9ad48f3346094497c9091ed1edad9ecf3c77d29af7abf1a8ed973"
+  },
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/observations.tex",
+    "start": 53,
+    "end": 60,
+    "labels": [
+      "th:power"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 14,
+    "number": "Theorem 4.4",
+    "sha256": "6345db4be967fad3c866ca8335c12636b86bfdf275c9df1aebd0a228f278bb10"
+  },
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/states.tex",
+    "start": 6,
+    "end": 19,
+    "labels": [
+      "th:nine"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:four"
+    ],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 14,
+    "number": "Theorem 5.1",
+    "sha256": "d19063ea2bcc0fac2b4d06e7b48a947a7b120c0c113bf537e94cd37113f0b7dd"
+  },
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/counts.tex",
+    "start": 18,
+    "end": 30,
+    "labels": [
+      "th:local"
+    ],
+    "caption": "Gaussian approximation and residues",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 16,
+    "number": "Theorem 6.1",
+    "sha256": "962ef5cb29337da82c997c1a24fbe77ae57535f8fd213c0705eaeb21d6bf7ef5"
+  },
+  {
+    "env": "theorem",
+    "source": "Joint_Cofactor_Signs_sources/counts.tex",
+    "start": 32,
+    "end": 39,
+    "labels": [
+      "th:anchor"
+    ],
+    "caption": "Dependence on the observed label",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 16,
+    "number": "Theorem 6.2",
+    "sha256": "68b38d13b95103b8a4ca8ccb3fa0830deb3a62663e1ebb91115100adcfb85d03"
+  },
+  {
+    "env": "corollary",
+    "source": "Joint_Cofactor_Signs_sources/counts.tex",
+    "start": 41,
+    "end": 58,
+    "labels": [
+      "cor:window-constants"
+    ],
+    "caption": "Constants for the prime windows",
+    "refs": [
+      "th:local"
+    ],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 17,
+    "number": "Corollary 6.3",
+    "sha256": "755c909d5b1441d78baca1a4e81ed3c51ca63866aec32cc47d7d543510335e1b"
+  },
+  {
+    "env": "proposition",
+    "source": "Joint_Cofactor_Signs_sources/balanced.tex",
+    "start": 4,
+    "end": 10,
+    "labels": [
+      "prop:good"
+    ],
+    "caption": "",
+    "refs": [
+      "th:nine"
+    ],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 19,
+    "number": "Proposition 7.1",
+    "sha256": "a9dccf7aa3d548fa75a36fd348d0b6e3a0598f16a74cd71d973ec081b3a7cd6a"
+  },
+  {
+    "env": "proposition",
+    "source": "Joint_Cofactor_Signs_sources/sieve.tex",
+    "start": 5,
+    "end": 7,
+    "labels": [
+      "prop:sieve"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 21,
+    "number": "Proposition A.1",
+    "sha256": "3c12e9333135feb9272e192aff1ba0531283954d0fb5169466c077b0b8420852"
+  },
+  {
+    "env": "proposition",
+    "source": "Joint_Cofactor_Signs_sources/sieve.tex",
+    "start": 71,
+    "end": 77,
+    "labels": [
+      "prop:origin"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 22,
+    "number": "Proposition A.2",
+    "sha256": "159ae2c359793d72571a26cd0777334a2876398c3b9b9cb9288bc6d0f3ba9bbf"
+  },
+  {
+    "env": "corollary",
+    "source": "Joint_Cofactor_Signs_sources/rough.tex",
+    "start": 3,
+    "end": 10,
+    "labels": [],
+    "caption": "",
+    "refs": [],
+    "pdf": "Joint_Cofactor_Signs.pdf",
+    "page": 24,
+    "number": "Corollary B.1",
+    "sha256": "aad90a869acd3b2ceee478ba2eb4581ef015d31c3899534e9cc1ed680261f33f"
+  }
+]
