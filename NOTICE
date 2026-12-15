@@ -1,0 +1,20 @@
+Joint cofactor signs in prime-factor windows on consecutive integers
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24578855
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/parity-rough-cofactor-lean/tree/73ce0d8650e4127c284ad9a22d03e8b9fe3ef59c
+Namespace and imports changed. See docs/reuse.json for all 3 files.
+
+The optional source adaptation in scripts/siegel uses the OpenAI math
+release under Apache-2.0, pinned at
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+It changes module headers, imports, exposure, options and compatibility with
+Lean 4.37.0-rc2. The selected auxiliary files originate in the two patches
+supplied by that release. See scripts/siegel/README.md and port.json for
+credits, exact file digests, transformations and the separate proof scope.
+
+The software in this repository is distributed under Apache-2.0.

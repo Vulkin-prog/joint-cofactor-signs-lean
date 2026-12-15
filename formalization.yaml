@@ -1,0 +1,76 @@
+version: v0.4
+project:
+  name: Joint Cofactor Signs in Prime-Factor Windows
+  description: Exact disclosure costs, numerical phases, finite messages, a signed renewal estimate and
+    decay of the signed fair-split operator.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.PR
+sources:
+- title: Joint cofactor signs in prime-factor windows on consecutive integers
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24578855
+  type: paper
+  relationship: formalizes
+  location: Theorems 1.1 and 1.2, Lemmas 3.1 and 3.2, Proposition 4.3, Theorems 5.1 and 6.2, Appendix
+    B.
+  note: Partial. The local estimate and signed operator norm requested in Appendix B have proofs. The
+    question on the whole dyad has further steps outside Lean.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Investigate cofactor disclosure and prove, improve or isolate open estimates with
+      fully specified dependencies.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: The compared signed arithmetic results use one Siegel–Walfisz premise. A separate reproducible
+    Lean build proves it and derives the unconditional results. See docs/findings.md.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - The matrix argument identifies the exact alphabet cost for real signs. Arithmetic rectangle discrepancy
+    is an input.
+  - Eight affine masks suffice for degree at most three. Repeated primes are counted with multiplicity.
+  - The finite stochastic-kernel results control the dependence score and arbitrary rank-one errors.
+    The analytic Poisson approximation is not included.
+  - Appendix B asks a question. The new local estimate permits all interval conventions. The channel
+    estimate is stated on the real adjoint, with a common reference mass.
+  - The optional proof of the progression input is separate from the comparison project. No assertion
+    of a Lean proof of the whole amplification is made.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/parity-rough-cofactor-lean/tree/73ce0d8650e4127c284ad9a22d03e8b9fe3ef59c
+  relationship: adapts
+  note: 3 modules adapted. See docs/reuse.json for the precise file-level provenance.
+- id: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+  relationship: adapts
+  note: Optional 159-module dependency closure for Siegel–Walfisz. See scripts/siegel and its source
+    hashes.

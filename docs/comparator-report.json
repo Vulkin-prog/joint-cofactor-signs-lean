@@ -1,0 +1,141 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc": {"stdout": "checked 44214 declarations\n", "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 44217 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 44217 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 0.7s (index 0.0s), check 5.6s\ncon-leche: stats: check pool: 5.670s wall, 5 workers, 44217 records, busy 28.232s (99.5%); tail 0.024s after the last start, 5 busy then, 0.050s worker-time in it (41.1%)\ncon-leche: stats: peak RSS 0.46 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["JointCofactors.Results.walk_lower",
+    "JointCofactors.Results.factor_bound",
+    "JointCofactors.Results.total_influence",
+    "JointCofactors.Results.row_exact",
+    "JointCofactors.Results.matrix_mass",
+    "JointCofactors.Results.disclosure",
+    "JointCofactors.Results.allSigns_bound",
+    "JointCofactors.Results.exact_factor",
+    "JointCofactors.Results.variation",
+    "JointCofactors.Results.identify",
+    "JointCofactors.Results.point_distance",
+    "JointCofactors.Results.exact_labels",
+    "JointCofactors.Results.unit_phase",
+    "JointCofactors.Results.word_phase",
+    "JointCofactors.Results.marked_law",
+    "JointCofactors.Results.directed",
+    "JointCofactors.Results.directed_bound",
+    "JointCofactors.Results.four_signs",
+    "JointCofactors.Results.quotient",
+    "JointCofactors.Results.mixed_extraction",
+    "JointCofactors.Results.mask_bounded",
+    "JointCofactors.Results.mask_cubic",
+    "JointCofactors.Results.mask_minimum",
+    "JointCofactors.Results.loss",
+    "JointCofactors.Results.one_bit",
+    "JointCofactors.Results.rank_one",
+    "JointCofactors.Results.one_bit_approximation",
+    "JointCofactors.Results.rough_fixed",
+    "JointCofactors.Results.first_mul",
+    "JointCofactors.Results.second_mul",
+    "JointCofactors.Results.anchor_forward",
+    "JointCofactors.Results.anchor_inverse",
+    "JointCofactors.Results.scaled_forward",
+    "JointCofactors.Results.scaled_inverse",
+    "JointCofactors.Results.band_transfer",
+    "JointCofactors.Results.remove_common",
+    "JointCofactors.Results.scaled_phase",
+    "JointCofactors.Results.paired_phase",
+    "JointCofactors.Results.even_obstruction",
+    "JointCofactors.Results.atom_total",
+    "JointCofactors.Results.atom_abs",
+    "JointCofactors.Results.insertion",
+    "JointCofactors.Results.repeat_bound",
+    "JointCofactors.Results.renewal",
+    "JointCofactors.Results.derivative",
+    "JointCofactors.Results.positive_hinge",
+    "JointCofactors.Results.lower_tail",
+    "JointCofactors.Results.signed_hinge",
+    "JointCofactors.Results.cancellation",
+    "JointCofactors.Results.unweight_cell",
+    "JointCofactors.Results.translates",
+    "JointCofactors.Results.mark_cell",
+    "JointCofactors.Results.prime_kernel",
+    "JointCofactors.Results.difference",
+    "JointCofactors.Results.amplitude",
+    "JointCofactors.Results.iteration",
+    "JointCofactors.Results.mertens_effective",
+    "JointCofactors.Results.site_uniform",
+    "JointCofactors.Results.abel",
+    "JointCofactors.Results.abel_error",
+    "JointCofactors.Results.sw_range",
+    "JointCofactors.Results.band_identity",
+    "JointCofactors.Results.levels",
+    "JointCofactors.Results.scales",
+    "JointCofactors.Results.geometric",
+    "JointCofactors.Results.negligible",
+    "JointCofactors.Results.local_half_open",
+    "JointCofactors.Results.finite_interval",
+    "JointCofactors.Results.all_cells",
+    "JointCofactors.Results.liouville_product",
+    "JointCofactors.Results.exclusive_eq",
+    "JointCofactors.Results.signed_local",
+    "JointCofactors.Results.unsigned_iteration",
+    "JointCofactors.Results.unsigned_prime",
+    "JointCofactors.Results.observed_insert",
+    "JointCofactors.Results.jump_cost",
+    "JointCofactors.Results.comparison",
+    "JointCofactors.Results.paired_cell",
+    "JointCofactors.Results.low_mass",
+    "JointCofactors.Results.high_point",
+    "JointCofactors.Results.channel",
+    "JointCofactors.Results.collision_cost",
+    "JointCofactors.Results.mesh_allowance",
+    "JointCofactors.Results.signed_operator"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [5868/5994] Built JointCofactors.BasisData (1.2s)\n✔ [5870/5994] Built JointCofactors.Rough (1.0s)\n✔ [5872/5994] Built JointCofactors.Abel (1.1s)\n✔ [5874/5994] Built JointCofactors.Site (1.1s)\n✔ [5876/5994] Built JointCofactors.Mertens (1.2s)\n✔ [5878/5994] Built JointCofactors.Insert (963ms)\n✔ [5880/5994] Built JointCofactors.AbelError (1.3s)\n✔ [5882/5994] Built JointCofactors.PrimeWeight (1.2s)\n✔ [5884/5994] Built JointCofactors.LargeShift (1.4s)\n✔ [5886/5994] Built JointCofactors.Repeated (1.0s)\n✔ [5888/5994] Built JointCofactors.Anchors (827ms)\n✔ [5890/5994] Built JointCofactors.Narrow (1.0s)\n✔ [5892/5994] Built JointCofactors.Orthogonal (1.0s)\n✔ [5894/5994] Built JointCofactors.Phases (863ms)\n✔ [5896/5994] Built JointCofactors.Renewal (1.1s)\n✔ [5898/5994] Built JointCofactors.Extraction (1.1s)\n✔ [5900/5994] Built JointCofactors.Word (1.1s)\n✔ [5902/5994] Built JointCofactors.Primitive (1.2s)\n✔ [5904/5994] Built JointCofactors.MaskCost (1.2s)\n✔ [5906/5994] Built JointCofactors.Positive (1.3s)\n✔ [5908/5994] Built JointCofactors.Signs (1.0s)\n✔ [5910/5994] Built JointCofactors.Signed (1.3s)\n✔ [5912/5994] Built JointCofactors.Interval (893ms)\n✔ [5914/5994] Built JointCofactors.Average (857ms)\n✔ [5916/5994] Built JointCofactors.Translate (962ms)\n✔ [5918/5994] Built JointCofactors.Model (944ms)\n✔ [5920/5994] Built JointCofactors.Kernel (1.1s)\n✔ [5922/5994] Built JointCofactors.Walk (1.0s)\n✔ [5924/5994] Built JointCofactors.Comparison (1.7s)\n✔ [5926/5994] Built JointCofactors.Unsigned (1.6s)\n✔ [5928/5994] Built JointCofactors.OneStep (1.7s)\n✔ [5930/5994] Built JointCofactors.Parity (1.5s)\n✔ [5932/5994] Built JointCofactors.Grid (1.0s)\n✔ [5934/5994] Built JointCofactors.Iteration (1.6s)\n✔ [5936/5994] Built JointCofactors.Factor (1.1s)\n✔ [5938/5994] Built JointCofactors.Paired (1.3s)\n✔ [5940/5994] Built JointCofactors.Primes (1.1s)\n✔ [5942/5994] Built JointCofactors.Rows (1.1s)\n✔ [5944/5994] Built JointCofactors.Low (1.3s)\n✔ [5946/5994] Built JointCofactors.Optimal (907ms)\n✔ [5948/5994] Built JointCofactors.UnsignedBound (2.3s)\n✔ [5949/5994] Built JointCofactors.SiteUniform (1.2s)\n✔ [5952/5994] Built JointCofactors.High (1.1s)\n✔ [5954/5994] Built JointCofactors.Messages (1.2s)\n✔ [5956/5994] Built JointCofactors.Progression (1.2s)\n✔ [5958/5994] Built JointCofactors.Recover (1.5s)\n✔ [5960/5994] Built JointCofactors.Channel (1.1s)\n✔ [5962/5994] Built JointCofactors.RankOne (938ms)\n✔ [5964/5994] Built JointCofactors.Band (892ms)\n✔ [5966/5994] Built JointCofactors.Levels (1.1s)\n✔ [5968/5994] Built JointCofactors.Scale (988ms)\n✔ [5970/5994] Built JointCofactors.Price (990ms)\n✔ [5972/5994] Built JointCofactors.Local (1.2s)\n✔ [5974/5994] Built JointCofactors.UnsignedPrime (1.6s)\n✔ [5976/5994] Built JointCofactors.Endpoint (903ms)\n✔ [5978/5994] Built JointCofactors.PrimeCosts (1.0s)\n✔ [5980/5994] Built JointCofactors.AllCells (1.1s)\n✔ [5982/5994] Built JointCofactors.Mesh (839ms)\n✔ [5984/5994] Built JointCofactors.ProductLaw (894ms)\n✔ [5986/5994] Built JointCofactors.Costs (914ms)\n✔ [5988/5994] Built JointCofactors.SignedOperator (985ms)\n✔ [5990/5994] Built JointCofactors (599ms)\n✔ [5992/5994] Built Solution (1.3s)\nBuild completed successfully (5994 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [5867/5869] Built Challenge (3.4s)\nwarning: Challenge.lean:341:8: declaration uses `sorry`\nwarning: Challenge.lean:345:8: declaration uses `sorry`\nwarning: Challenge.lean:348:8: declaration uses `sorry`\nwarning: Challenge.lean:351:8: declaration uses `sorry`\nwarning: Challenge.lean:355:8: declaration uses `sorry`\nwarning: Challenge.lean:359:8: declaration uses `sorry`\nwarning: Challenge.lean:363:8: declaration uses `sorry`\nwarning: Challenge.lean:367:8: declaration uses `sorry`\nwarning: Challenge.lean:373:8: declaration uses `sorry`\nwarning: Challenge.lean:379:8: declaration uses `sorry`\nwarning: Challenge.lean:384:8: declaration uses `sorry`\nwarning: Challenge.lean:389:8: declaration uses `sorry`\nwarning: Challenge.lean:396:8: declaration uses `sorry`\nwarning: Challenge.lean:401:8: declaration uses `sorry`\nwarning: Challenge.lean:407:8: declaration uses `sorry`\nwarning: Challenge.lean:413:8: declaration uses `sorry`\nwarning: Challenge.lean:417:8: declaration uses `sorry`\nwarning: Challenge.lean:421:8: declaration uses `sorry`\nwarning: Challenge.lean:429:8: declaration uses `sorry`\nwarning: Challenge.lean:436:8: declaration uses `sorry`\nwarning: Challenge.lean:441:8: declaration uses `sorry`\nwarning: Challenge.lean:445:8: declaration uses `sorry`\nwarning: Challenge.lean:451:8: declaration uses `sorry`\nwarning: Challenge.lean:459:8: declaration uses `sorry`\nwarning: Challenge.lean:465:8: declaration uses `sorry`\nwarning: Challenge.lean:471:8: declaration uses `sorry`\nwarning: Challenge.lean:478:8: declaration uses `sorry`\nwarning: Challenge.lean:485:8: declaration uses `sorry`\nwarning: Challenge.lean:489:8: declaration uses `sorry`\nwarning: Challenge.lean:494:8: declaration uses `sorry`\nwarning: Challenge.lean:499:8: declaration uses `sorry`\nwarning: Challenge.lean:504:8: declaration uses `sorry`\nwarning: Challenge.lean:509:8: declaration uses `sorry`\nwarning: Challenge.lean:513:8: declaration uses `sorry`\nwarning: Challenge.lean:521:8: declaration uses `sorry`\nwarning: Challenge.lean:528:8: declaration uses `sorry`\nwarning: Challenge.lean:535:8: declaration uses `sorry`\nwarning: Challenge.lean:544:8: declaration uses `sorry`\nwarning: Challenge.lean:552:8: declaration uses `sorry`\nwarning: Challenge.lean:556:8: declaration uses `sorry`\nwarning: Challenge.lean:560:8: declaration uses `sorry`\nwarning: Challenge.lean:565:8: declaration uses `sorry`\nwarning: Challenge.lean:572:8: declaration uses `sorry`\nwarning: Challenge.lean:582:8: declaration uses `sorry`\nwarning: Challenge.lean:586:8: declaration uses `sorry`\nwarning: Challenge.lean:590:8: declaration uses `sorry`\nwarning: Challenge.lean:594:8: declaration uses `sorry`\nwarning: Challenge.lean:598:8: declaration uses `sorry`\nwarning: Challenge.lean:602:8: declaration uses `sorry`\nwarning: Challenge.lean:606:8: declaration uses `sorry`\nwarning: Challenge.lean:611:8: declaration uses `sorry`\nwarning: Challenge.lean:617:8: declaration uses `sorry`\nwarning: Challenge.lean:623:8: declaration uses `sorry`\nwarning: Challenge.lean:629:8: declaration uses `sorry`\nwarning: Challenge.lean:634:8: declaration uses `sorry`\nwarning: Challenge.lean:644:8: declaration uses `sorry`\nwarning: Challenge.lean:651:8: declaration uses `sorry`\nwarning: Challenge.lean:656:8: declaration uses `sorry`\nwarning: Challenge.lean:660:8: declaration uses `sorry`\nwarning: Challenge.lean:665:8: declaration uses `sorry`\nwarning: Challenge.lean:671:8: declaration uses `sorry`\nwarning: Challenge.lean:677:8: declaration uses `sorry`\nwarning: Challenge.lean:684:8: declaration uses `sorry`\nwarning: Challenge.lean:691:8: declaration uses `sorry`\nwarning: Challenge.lean:696:8: declaration uses `sorry`\nwarning: Challenge.lean:700:8: declaration uses `sorry`\nwarning: Challenge.lean:705:8: declaration uses `sorry`\nwarning: Challenge.lean:710:8: declaration uses `sorry`\nwarning: Challenge.lean:717:8: declaration uses `sorry`\nwarning: Challenge.lean:723:8: declaration uses `sorry`\nwarning: Challenge.lean:727:8: declaration uses `sorry`\nwarning: Challenge.lean:732:8: declaration uses `sorry`\nwarning: Challenge.lean:735:8: declaration uses `sorry`\nwarning: Challenge.lean:742:8: declaration uses `sorry`\nwarning: Challenge.lean:747:8: declaration uses `sorry`\nwarning: Challenge.lean:752:8: declaration uses `sorry`\nwarning: Challenge.lean:759:8: declaration uses `sorry`\nwarning: Challenge.lean:764:8: declaration uses `sorry`\nwarning: Challenge.lean:771:8: declaration uses `sorry`\nwarning: Challenge.lean:777:8: declaration uses `sorry`\nwarning: Challenge.lean:785:8: declaration uses `sorry`\nwarning: Challenge.lean:792:8: declaration uses `sorry`\nwarning: Challenge.lean:796:8: declaration uses `sorry`\nwarning: Challenge.lean:802:8: declaration uses `sorry`\nBuild completed successfully (5869 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

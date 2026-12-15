@@ -1,0 +1,3241 @@
+{
+  "JointCofactors.R": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.Results.abel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.abel_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.allSigns_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.all_cells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.amplitude": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.anchor_forward": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.anchor_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.atom_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.atom_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.band_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.band_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.cancellation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.channel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.collision_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.directed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.directed_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.disclosure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.even_obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.exact_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.exact_labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.exclusive_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.factor_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.finite_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.first_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.four_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.geometric": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.high_point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.identify": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.insertion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.iteration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.jump_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.levels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.liouville_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.local_half_open": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.low_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.lower_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.mark_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.marked_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.mask_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.mask_cubic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.mask_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.matrix_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.mertens_effective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.mesh_allowance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.mixed_extraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.negligible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.observed_insert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.one_bit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.one_bit_approximation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.paired_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.paired_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.point_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.positive_hinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.prime_kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.quotient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.rank_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.remove_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.renewal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.repeat_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.rough_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.row_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.scaled_forward": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.scaled_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.scaled_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.scales": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.second_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.signed_hinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.signed_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.signed_operator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.site_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.sw_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.total_influence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.translates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.unit_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.unsigned_iteration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.unsigned_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.unweight_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.variation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.walk_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.Results.word_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.abel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Abel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.abel_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/AbelError.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.aligned": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Walk.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.allSigns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.allSigns_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Optimal.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.allSigns_probe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Optimal.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.all_cells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/AllCells.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.all_powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/PrimeWeight.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.allowance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.allowance_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Price.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.amplitude": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/OneStep.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.anchor_forward": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "JointCofactors/Anchors.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.anchor_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Anchors.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.atom": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.atom_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Site.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.atom_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Site.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.atom_switch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Site.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.atom_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Site.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.backwards": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Grid.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.balanced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.balanced_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Kernel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.band_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Band.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.band_scalar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Levels.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.band_set": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Band.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.band_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Orthogonal.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.bit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.bit_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Walk.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.bit_reports": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Messages.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.cancellation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Signed.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cdf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.cdf_drop": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Signed.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cdf_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Site.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.cellHinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.cell_agrees": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cell_deriv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Interval.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cell_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Interval.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cell_le_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Interval.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cell_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Interval.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.channel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Channel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.channelConstant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.channelEstimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.channel_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Costs.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.collision_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/PrimeCosts.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.column_stability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/RankOne.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Comparison.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.comparison_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Comparison.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.decay_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/PrimeCosts.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primitive.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Kernel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.directed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Word.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.directed_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Word.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.disclosure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rows.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.displacement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.displacement_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.draw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.draw_insert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Average.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.draw_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Average.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.draw_parts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/High.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.draw_toss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Model.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.ell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.even_displacement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.even_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Parity.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.even_obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Phases.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.exact_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Optimal.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.exact_labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Recover.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.exchangeable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Walk.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.exclusive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.exclusive_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/ProductLaw.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Narrow.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.extend": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Average.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.factor_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.factorial_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/PrimeWeight.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.finite_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Endpoint.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.first_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rough.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.first_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Mertens.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.four_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Signs.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.geometric": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Scale.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.grid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.grid_point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Grid.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.grid_sup": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Grid.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.high": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.high_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/High.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.high_point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/High.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.hinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.hinge_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Site.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.identify": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Recover.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.influence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.insertion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Insert.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.inv_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Abel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.inv_sq_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Abel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.inverse_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/AbelError.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.iteration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Iteration.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.jump_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Comparison.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.kink": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primitive.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.label": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.label_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Recover.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.label_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/ProductLaw.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.large_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Costs.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.layout": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.le_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/SiteUniform.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.levels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Levels.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.liou": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.liou_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rough.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.liou_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rough.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.liou_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rough.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.liou_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Phases.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.liouville_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/ProductLaw.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.loc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.loc_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Site.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.localConstant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.local_half_open": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Local.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.log_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Mertens.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.log_prime_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Mertens.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.log_prime_sum_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Mertens.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.long_piece": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/OneStep.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Messages.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.low": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.low_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/PrimeCosts.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.low_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Low.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.low_point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Low.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.lower_hinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Positive.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.lower_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Positive.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mark_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Translate.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.marked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.markedCell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.marked_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Word.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mask_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Extraction.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mask_cubic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/MaskCost.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mask_minimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/MaskCost.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.matrix_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rows.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.mean_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Average.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mean_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Low.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mean_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Low.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mem_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primes.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mertens_effective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Narrow.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mesh_allowance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mesh_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.mixed_extraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Extraction.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.move": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.move_comm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Model.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.move_toss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Model.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.negligible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Price.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.observed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.observed_insert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Model.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.oddPart": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.odd_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.odd_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Parity.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.odd_nil": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Extraction.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.odd_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Extraction.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.odd_recurrence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.odd_single": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Extraction.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.oneBit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.one_bit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Messages.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.one_bit_approximation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/RankOne.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.orient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.orient_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Walk.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.paired_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Paired.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.paired_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Phases.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.partialSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.point_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Recover.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.polynomialMask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.positiveBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.positive_displacement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.positive_hinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Positive.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.positive_part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Costs.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.potential": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.power_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primitive.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.prefix_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Renewal.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.primeCell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.primeIn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.primeWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.prime_cdf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primes.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.prime_kernel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Kernel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.primes_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/SiteUniform.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.principal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Price.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.probe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.product": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.quotient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Signs.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.rank_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/RankOne.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.reflect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.reflect_twice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rows.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.reflected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rows.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.remove_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Phases.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.renewal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Renewal.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.repeat_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Repeated.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.report_contract": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/RankOne.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.reported": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.reports": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.residual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Mesh.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.residue_cast": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Progression.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.rough": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.rough_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rough.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.rowMark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.row_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rows.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.scale_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Scale.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.scaled_forward": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "JointCofactors/LargeShift.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.scaled_inverse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/LargeShift.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.scaled_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Phases.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.scales": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Scale.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.score_defect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Messages.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.second_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Rough.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.segment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.shift_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Repeated.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.short_piece": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/OneStep.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.signBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.sign_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Signs.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.signedBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.signedLocal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.signedMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.signed_hinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Signed.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.signed_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/ProductLaw.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.signed_operator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/SignedOperator.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.site_rates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/PrimeCosts.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.site_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/SiteUniform.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.small_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primes.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.smooth_hinge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primitive.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.split_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Channel.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.split_walk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Walk.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.stepFactor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.step_even": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Parity.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.step_odd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Parity.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.step_weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/PrimeWeight.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.swInput": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.sw_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Progression.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.swap_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Insert.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.test_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Interval.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.test_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Grid.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.theta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.toss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.toss_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Model.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.total_influence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Walk.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.total_score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Messages.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.translates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Translate.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.truncated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Primes.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.truncation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Grid.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.unit_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Word.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unitary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.unsignedCell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.unsigned_iteration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/UnsignedBound.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unsigned_long": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/UnsignedBound.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unsigned_mark": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Unsigned.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unsigned_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/UnsignedPrime.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unsigned_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Unsigned.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unsigned_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Unsigned.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unsigned_short": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/UnsignedBound.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.unweight_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Interval.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.variation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Optimal.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.walk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.walkMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.walk_cons": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Walk.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.walk_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.walk_parity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Parity.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.walk_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Factor.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.weight_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Narrow.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.weight_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Narrow.lean",
+    "kind": "theorem"
+  },
+  "JointCofactors.word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/BasisData.lean",
+    "kind": "def"
+  },
+  "JointCofactors.word_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "JointCofactors/Word.lean",
+    "kind": "theorem"
+  }
+}

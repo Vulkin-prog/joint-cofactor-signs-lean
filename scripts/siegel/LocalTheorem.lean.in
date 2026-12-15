@@ -1,0 +1,36 @@
+module
+
+public import JointCofactors.ProductLaw
+public import JointCofactors.SignedOperator
+public import OAI.NumberTheory.Jacobsthal.Sieve.ResidueSqrtSplit
+
+/-! # The signed local estimate, without progressions as a premise -/
+
+open Finset Real Filter
+open OAI.Erdos970.Erdos970Dependency.SiegelWalfisz
+namespace JointCofactors.Proof
+public section
+
+theorem progressions : swInput := by
+  obtain ⟨K,hK,h⟩ := residueTheta_log_power 2 210 (by norm_num) (by norm_num)
+  refine ⟨K,hK,?_⟩
+  filter_upwards [h] with X hX
+  intro d hd a ha hq
+  have hh : residueTheta a X=partialSum (primeIn a) X := by
+    rw [residueTheta,partialSum,Nat.range_succ_eq_Icc_zero]
+    exact sum_congr rfl fun n _ => residuePrimeWeight_eq a n
+  have h₂ : (2:ℝ)=(↑(2:ℕ):ℝ) := by norm_num
+  have h₃ : (210:ℝ)=(↑(210:ℕ):ℝ) := by norm_num
+  rw [h₂,h₃] at hX
+  simp only [rpow_natCast] at hX
+  rw [←hh]
+  exact hX d a ha hq
+
+/-- Appendix B's independent exclusive-product estimate for every interval. -/
+theorem signed_local_unconditional : signedLocal := signed_local progressions
+
+/-- The signed fair-split histogram channel, including its constant modes. -/
+theorem signed_operator_unconditional : channelEstimate := signed_operator progressions
+
+end
+end JointCofactors.Proof

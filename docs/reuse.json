@@ -1,0 +1,17 @@
+{
+  "JointCofactors/Mertens.lean": {
+    "git_blob": "a490803f0151f1e21884dc892ecf5487d79e899e",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/73ce0d8650e4127c284ad9a22d03e8b9fe3ef59c/RoughParity/Mertens.lean"
+  },
+  "JointCofactors/Narrow.lean": {
+    "git_blob": "ee5789964c88e34d7ab8f89b6f95a287fd67be51",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/73ce0d8650e4127c284ad9a22d03e8b9fe3ef59c/RoughParity/Narrow.lean"
+  },
+  "JointCofactors/PrimeWeight.lean": {
+    "git_blob": "228a1194c6266fc8fc61b1ed3b849b628c146ce3",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/parity-rough-cofactor-lean/blob/73ce0d8650e4127c284ad9a22d03e8b9fe3ef59c/RoughParity/PrimeWeight.lean"
+  }
+}

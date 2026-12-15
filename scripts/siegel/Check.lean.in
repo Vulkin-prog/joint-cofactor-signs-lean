@@ -1,0 +1,5 @@
+import OAI.NumberTheory.Jacobsthal.Sieve.ResidueSqrtSplit
+set_option format.width 500
+open OAI.Erdos970.Erdos970Dependency.SiegelWalfisz
+#check residueTheta_log_power
+#print axioms residueTheta_log_power
