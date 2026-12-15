@@ -24,6 +24,6 @@ lake comparator --paranoid --json
 python3 scripts/check_masks.py
 ```
 
-[Challenge](Challenge.lean) and [Solution](Solution.lean) give the comparison boundary. See the [source hashes](docs/validation.json), [axiom inventory](docs/axioms.json), [comparison report](docs/comparator-report.json) and [local Verso check](docs/rendering.json). The [optional application](scripts/siegel/LocalTheorem.lean.in) is excluded from that comparison and has a separate reproduction procedure.
+[Challenge](Challenge.lean) and [Solution](Solution.lean) give the comparison boundary. See the [source hashes](docs/validation.json), [axiom inventory](docs/axioms.json), [comparison report](docs/comparator-report.json) and [local Verso check](docs/rendering.json). The [optional application](scripts/siegel/LocalTheorem.lean.in) is excluded from that comparison and has a separate reproduction procedure. Its [fresh kernel replay](docs/siegel.json) succeeded. All four inspected declarations use only `propext`, `Classical.choice` and `Quot.sound`.
 
 Software is under [Apache-2.0](LICENSE). See [NOTICE](NOTICE) and the [adaptation register](docs/reuse.json). The manuscript and its headings retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The new research notes are also available under CC BY 4.0. OpenAI Codex (GPT-6) developed the proofs and prepared the notes at the author's request. No independent human review is implied.

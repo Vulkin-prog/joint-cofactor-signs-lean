@@ -1,0 +1,41 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "source": "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "manifest_sha256": "903bc6d29b1c59eff3dcf4284fecb2b451255189b21b43ac2a702132c421050e",
+  "upstream_modules": 159,
+  "modules_with_specific_edits": 30,
+  "namespace_counts": {
+    "OAI": 133,
+    "PrimeNumberTheoremAnd": 19,
+    "StrongPNT": 7
+  },
+  "source_sha256": {
+    "LocalTheorem": "72278708903369eb4fc0497b5d6af160a6b9d785d50b63c46793b70204d83bfd"
+  },
+  "axiom_inventory": {
+    "OAI.Erdos970.Erdos970Dependency.SiegelWalfisz.residueTheta_log_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JointCofactors.Proof.progressions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JointCofactors.Proof.signed_local_unconditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "JointCofactors.Proof.signed_operator_unconditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_kernel_replay": "leanchecker --fresh --verbose LocalTheorem",
+  "status": "accepted",
+  "scope": "Local Lean checks of the optional component. No Palomar submission."
+}

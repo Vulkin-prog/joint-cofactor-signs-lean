@@ -14,7 +14,7 @@ lake env python3 scripts/siegel/bridge.py --fresh
 
 The [builder](build.py) fetches a sparse checkout into `.lake/siegel/upstream`. The option `--checkout path/to/openai-math` selects an existing checkout at the pinned revision. Use `--prepare-only` for source verification without the build. The [manifest](port.json) contains the SHA-256 values of both the upstream and the adapted UTF-8 sources with LF line endings. It covers 133 OpenAI modules, 19 from the PrimeNumberTheoremAnd patch, and seven from the StrongPNT patch. The adaptation changes module headers, imports, declaration visibility and options. Thirty modules also need individually recorded edits. The builder extracts the relevant new-file hunks of the two patches directly, verifies the results and compiles the 159 files in dependency order.
 
-The [second program](bridge.py) compiles the application at trust level zero, checks the axiom reports of four named statements and, with `--fresh`, replays the import closure of `LocalTheorem` using `leanchecker`. The report is in `.lake/siegel/bridge.json`. Expect a substantial replay. The optional project is independent of the six local comparison checks for the 84 main statements. Neither check constitutes registration.
+The [second program](bridge.py) compiles the application at trust level zero, checks the axiom reports of four named statements and, with `--fresh`, replays the import closure of `LocalTheorem` using `leanchecker`. The report is in `.lake/siegel/bridge.json`. The [recorded replay](../../docs/siegel.json) succeeded for the pinned sources and Lean version. The optional project is independent of the six local comparison checks for the 84 main statements. Neither check constitutes registration.
 
 ## Attribution
 
