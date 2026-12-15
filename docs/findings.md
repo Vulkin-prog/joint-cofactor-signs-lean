@@ -21,6 +21,8 @@ The argument uses an exact inclusion identity, a positive fourth-root tail and a
 
 **Dependency boundary.** The two comparison statements have the explicit premise `swInput`. [The separate Lean application](../scripts/siegel/README.md) proves the premise from the pinned 159-module adaptation, with `signed_local_unconditional` and `signed_operator_unconditional` as its conclusions. There are no unproved prime-distribution axioms in that application. The supplementary build is outside the scope of the six comparison reports. The port uses the Jacobsthal development for progressions. It does not import a formal proof of the joint Dickman law.
 
+A [nine-page research note](two-rough-parts.pdf) with [TeX source](two-rough-parts.tex) proposes an affirmative answer to Question B.2 for every fixed positive shift and every fixed progression. It distinguishes the Lean results from the written transfer through the joint Dickman argument. That transfer needs independent review.
+
 **Transfer.** [Rough](../JointCofactors/Rough.lean), [LargeShift](../JointCofactors/LargeShift.lean), [Phases](../JointCofactors/Phases.lean) and [Orthogonal](../JointCofactors/Orthogonal.lean) prove the fixed-multiplier identities, both directions of the reindexing for an arbitrary positive shift, cancellation of phases, the even-sign obstruction and the finite inequality for disjoint prime bands. The global proof still needs the divisor moments, coupling of roots, integrated row moments, minor and major arc analysis, and adaptive sampling of the marked kernel. These estimates involve a growing graph and a separate arithmetic scale. The local result by itself gives no rate in the original dyad variable.
 
 ## Published results

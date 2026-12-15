@@ -1,0 +1,392 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=26mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={A signed split estimate for two rough parts}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Joint cofactor signs}\fancyhead[R]{\small\color{sea}Two rough parts}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\D}{\textup{[D]}}
+\newcommand{\repo}{https://github.com/Vulkin-prog/joint-cofactor-signs-lean}
+\newcommand{\file}[1]{\href{\repo/blob/ab7ea329b3377718983cce044e836d0fe96b9e49/JointCofactors/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\newcommand{\refd}[1]{\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/build/sections/#1.tex}{\textsf{#1}}}
+\setlength{\parskip}{.26em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{sea}\small\sffamily RESEARCH NOTE \hfill FOR CRITICAL REVIEW}
+\vspace{1.6em}
+
+\noindent{\LARGE\bfseries\color{ink} A signed split estimate for two rough parts\par}
+\smallskip
+\noindent{\large A proposed answer to Question B.2 of \cite{P}\par}
+\medskip
+\noindent{\small Prepared for Brice Pouly by OpenAI Codex. The global argument is a written proof proposal. The accompanying Lean development checks the local estimate and several finite reductions.}
+
+\section{What can the two observations predict?}
+Let $R_y(m)=\prod_{p>y}p^{v_p(m)}$ and let $\lam$ be the Liouville function. The convention at $p=y$ is immaterial to the argument. The distinction that matters is between a fixed multiplier and the moving information in an observation. Once $y$ exceeds every prime divisor of $a$, we have $R_y(am)=R_y(m)$ for \emph{every} $m$, even when $(a,m)>1$.
+
+\begin{theorem}\label{thm}
+Fix positive integers $h,b$ and a residue $r_0$ modulo $b$. Let both $y_1,y_2$ tend to infinity at arbitrary rates as $X\to\infty$. For $i,j\in\{0,1\}$ with $i+j=1$,
+\begin{align*}
+ \frac1X\!\!\!\sum_{\substack{X<n\le2X\\ n\equiv r_0\pmod b}}\!\!\!
+ &\lam(n)^i\lam(n+h)^j\chi(n)\overline{\chi(n+h)}\\[-2pt]
+ &\hspace{4em}{}\cdot G(R_{y_1}(n)) H(R_{y_2}(n+h))=o(1)
+\end{align*}
+uniformly over complex functions $G,H$ bounded by one in modulus and completely multiplicative unit phases $\chi$. All three may vary with $X$.
+\end{theorem}
+
+Taking $h=1$ and $r_0=0$ gives Question B.2 with tests bounded by one as in \cite{P}. A function of the two observations jointly need not be a product. The assertion concerns separate tests. The condition $i+j=1$ is essential for the uniformity in $\chi$ since $\chi=\lam$ cancels two signs. The argument supplies no rate in $X$.
+
+Write $U(n)=\lam(n)^i\chi(n)G(R_{y_1}(n))$ and $F(n)=\lam(n)^j\overline{\chi(n)}H(R_{y_2}(n))$. We will use only $|U|,|F|\le1$ and, for every fixed $a$, the eventual identities
+\begin{equation}\label{eq:scale}
+ U(am)=\alpha(a)U(m),\qquad F(am)=\beta(a)F(m),\qquad
+ \alpha(a)\beta(a)=\lam(a)
+\end{equation}
+for all $m$, with $|\alpha(a)|=|\beta(a)|=1$. For fixed $B$ the identities apply simultaneously to the entire finite list of coefficients used below. This also covers changes in the observation maps with the same invariance.
+
+The proof uses the divisor weights and graph estimates of \cite{D}. In the off-diagonal square each edge acquires the product of the Liouville signs of its two chosen divisors. This suggests inserting the sign \emph{inside} the fair split at each site. We prove that the entire resulting operator is small. This removes the main term before one has to estimate short averages of the labels. We first establish this new estimate independently of the global argument.
+
+\section{A signed lower-tail estimate}
+Fix a large real $B$ and put
+\[
+ P_0=B^{1000},\quad R=B/\log P_0,\quad
+ \setP=\{p\text{ prime}:P_0<p\le e^{4B}\},\quad
+ r_p=\frac1{4p},\quad z_p=\frac{\log p}B.
+\]
+For $S\subseteq\setP$ write $a_S=\prod_{p\in S}p$ and $L=L(S)=\sum_{p\in S} z_p$. For $\sigma\in\{1,-1\}$ assign the weights
+\[
+ w_\sigma(S)=\prod_{p\in S}(\sigma r_p)\prod_{p\notin S}(1-r_p),
+ \qquad \E_\sigma f=\sum_S w_\sigma(S) f(S).
+\]
+Here and below the complement is relative to $\setP$. Thus $\E_+$ is an expectation and $\E_- f=\E_+[\lam(a_S)f]$. Define
+\[
+ F_\sigma(x)=\E_\sigma\ind_{L\le x},\qquad
+ V_\sigma(x)=\E_\sigma(x-L)_+ .
+\]
+The right derivative of $V_\sigma$ is $F_\sigma$, including at atoms.
+
+\begin{lemma}\label{lem:renew}
+Set $D=2/R$ and $\varepsilon=B^{-1000}$. For $D\le x\le4$ we have
+\[
+ F_+(x)\le 9x^{1/4},\qquad
+ |F_-(x)|\le36D^{1/2}x^{-1/4}.
+\]
+\end{lemma}
+\begin{proof}
+For $0\le t\le4$, the elementary estimate $\sum_{p\le z}(\log p)/p=\log z+O(1)$ gives
+\[
+ \left|\sum_{z_p\le t}z_p r_p-\frac t4\right|+8\varepsilon\le D.
+\]
+For a test $f(S)$ choose extensions $g_p(S)$ that equal $f(S\cup\{p\})$ for $p\notin S$. Pair $S$ with $S\cup\{p\}$ and use
+$(1-r_p)w_\sigma(S\cup\{p\})=\sigma r_p w_\sigma(S)$. This gives the exact insertion identity
+\begin{equation}\label{eq:ins}
+ \E_\sigma Lf-\sigma\E_\sigma\!\sum_p z_p r_p g_p
+ =\E_\sigma\!\sum_{p\in S} z_p r_p(f-\sigma g_p).
+\end{equation}
+With $f=\ind_{L\le x}$ and $g_p=\ind_{L+z_p\le x}$, the right side has absolute value at most $2\varepsilon xF_+(x)$. The preceding prime estimate, applied at $x-L$ when $L\le x$, now gives
+\begin{equation}\label{eq:ed}
+ \left|xF_\sigma(x)-(1+\sigma/4)V_\sigma(x)\right|\le D F_+(x)
+ \qquad(0\le x\le4).
+\end{equation}
+For the positive measure this makes $V_+(x)/(x+D)^{5/4}$ nondecreasing. If $D\le x\le2$, then
+\[
+ xF_+(x)\le V_+(2x)\le 4\left(\frac{2x+D}{4+D}\right)^{5/4}.
+\]
+The claimed upper bound follows, and is trivial for $x>2$.
+
+For each choice of sign set $W(x)=\pm V_-(x)+18D x^{1/4}$. On $[D,4]$, \eqref{eq:ed} yields $xW'_+(x)\le 3W(x)/4$. Thus $W(x)/x^{3/4}$ is nonincreasing. All monotonicity assertions here also follow by splitting at the finitely many atoms and using continuity. Since $|V_-(D)|\le D F_+(D)$, we obtain $|V_-(x)|\le27 D^{1/2}x^{3/4}$. Return to \eqref{eq:ed} and use $D\le x$.
+\end{proof}
+
+\section{Joint logarithmic and residue cells}
+Write $\mathcal R_d=(\ZZ/d\ZZ)^\times$ for $1\le d\le B$, so every $p\in\setP$ is a unit. In this section $a\in\mathcal R_d$. Define a cell and its first moment by
+\[
+ C_\sigma(a;x,y)=\E_\sigma\ind_{\{x<L\le y,\ a_S\equiv a\bmod d\}},
+ \quad M_\sigma(a;x,y)=\E_\sigma L\ind_{\{x<L\le y,\ a_S\equiv a\bmod d\}}.
+\]
+For $0<x\le y$,
+\begin{equation}\label{eq:unweight}
+ |C_\sigma(a;x,y)|\le\frac1x\sup_{x\le u\le y}|M_\sigma(a;x,u)|.
+\end{equation}
+Indeed, partial summation gives the final moment divided by $y$ plus $\int_x^y M_\sigma(a;x,u)\,du/u^2$.
+
+\begin{lemma}\label{lem:cell}
+Let $\theta=B^{-1/10}$, $\mu=\delta/\varphi(d)$ and $C=9\sqrt2\,4^{5/4}$. For $y\le4$ and $0\le y-x\le\delta$ we have, uniformly in the residue,
+\begin{align*}
+ |C_-(a;x,y)|&\le C\mu R^{-1/2}\theta^{-5/4}+B^{-80} &&(x\ge 3\theta/4),\\
+ C_+(a;x,y)&\le4\mu+B^{-80} &&(x\ge1/4).
+\end{align*}
+\end{lemma}
+\begin{proof}
+Use $\eta_0=B^{-1/2}$, $c=1/(4\varphi(d))$ and $E=B^{-100}$. The one prime-distribution estimate we need here is
+\begin{equation}\label{eq:sw}
+ \left|\sum_{\substack{\eta_0<z_p\le u\\ p\equiv a\bmod d}}z_p r_p
+       -c(u-\eta_0)_+\right|\le E\qquad(u\le4).
+\end{equation}
+For $u>\eta_0$ use Siegel--Walfisz for $\sum\log p$ on $[e^{\sqrt B},e^{Bu}]$ with $d\le(\log z)^2$ and logarithmic saving $210$. The relative error is at most $B^{-104}$ for large $B$ after absorption of the constant. Partial summation against $1/(4Bz)$ gives \eqref{eq:sw}. For $u\le\eta_0$ both quantities vanish.
+
+Apply \eqref{eq:ins} to the cell indicator, inserting a factor $p$ in both the residue and log coordinate, also for $p\in S$. For $y\le4$ we obtain
+\[
+ \left|M_\sigma(a;x,y)-\sigma\sum_p z_p r_p
+ C_\sigma(a/p;x-z_p,y-z_p)\right|\le8\varepsilon.
+\]
+For $z_p>\eta_0$ interchange the sums. For each fixed $S$ the desired prime class is $a/a_S$, so \eqref{eq:sw} replaces this part of the sum, up to $2E$, by
+\[
+ c\bigl(V_\sigma(y-\eta_0)-V_\sigma(x-\eta_0)\bigr).
+\]
+For $2D\le\eta_0\le t$ and $2t\le x$ its absolute value after replacement is at most $c\delta A_\sigma(t)$, where
+\[
+ A_+(t)=1,\qquad A_-(t)=36 D^{1/2}t^{-1/4}
+\]
+by Lemma~\ref{lem:renew}. The small primes in the marked sum carry total weight at most $\eta_0$ by the first prime estimate. If $K$ bounds the absolute values of their shifted cells for every prefix, \eqref{eq:unweight} gives a bound
+\[
+ (P+\eta_0 K)/(2t),\qquad
+ P=8\varepsilon+2E+c\delta A_\sigma(t).
+\]
+Starting with $K=1$, induction for $x\ge2t+n\eta_0$ gives $P/t+(\eta_0/t)^n$. Each step decreases the lower endpoint by at most $\eta_0$ and does not increase the width. Take $n=250$ and $t=\theta/4$ for the negative sign, $t=1/16$ for the positive sign. These choices give the stated constants.
+\end{proof}
+
+For a different endpoint convention one may use arbitrarily small outward or inward perturbations selecting exactly the same finite support. Below we only need this at lower endpoints at least $\theta$ in the signed estimate, with room also in the iteration for the positive estimate. Thus a log cell cut by another interval causes no atomic boundary loss.
+
+\section{The signed split has small norm}
+Let a site $S$ include each $p\in\setP$ independently with probability $1/p$. From $S$, keep each member independently with probability $1/2$ and call the product $a$. Record $(\log a/B,a\bmod d)$ in $I\times\mathcal R_d$, $I=[1/2,3]$. Divide $I$ into equal consecutive cells of width $\delta\asymp B^{-11/10}$. The measure on this space is Lebesgue measure times uniform probability. Index the resulting rectangles by $A$, each of measure $\mu=\delta/\varphi(d)$.
+\begin{theorem}\label{thm:split}
+Uniformly for $1\le d\le B$, the signed histogram operator
+\[
+ U_d^\lam g\big|_A=\mu^{-1}\E[g(S)\lam(a)\ind_{\{(\log a/B,a\bmod d)\in A\}}]
+\]
+has $L^2$ operator norm $O(B^{-1/80})$ from the site probability space to $I\times\mathcal R_d$.
+\end{theorem}
+\begin{proof}
+It suffices by duality to test real steps $f_A$, extended by zero, and bound
+\[
+ Q(f)=\E_S\big(\E_{\rm split}[\lam(a)f(a)\mid S]\big)^2,\qquad
+ f(a)=f(\log a/B,a\bmod d).
+\]
+The general case follows by taking cell averages and separating real and imaginary parts. Let $C_0,E_1,E_2$ be three independent subset products with law $w_+$ from Section~2. Write $E$ for an independent product with that law. We claim
+\begin{equation}\label{eq:comp}
+ Q(f)\le \E_{C_0}\big(\E_E\lam(E) f(C_0 E)\big)^2
+          +8\norm f_\infty^2\sum_{p\in\setP}r_p^2.
+\end{equation}
+Indeed, two splits of one site at each prime give four outcomes. Neither occurs with probability $1-3r_p$, and the common part or either exclusive part occurs with probability $r_p$ each. The common sign cancels. Replacing these three mutually exclusive hits by independent hits changes the law by $O(r_p^2)$ in total variation, including the new intersections. For the explicit constant set $r=r_p$. The excess probability at no hit is $3r^2-r^3$, the loss over the three single hits is $6r^2-3r^3$, and the new multiple hits have probability $3r^2-2r^3$. A direct absolute-value comparison gives $12r^2$ as an upper bound. To obtain \eqref{eq:comp}, condition on the existing common part. Write $u,v,w$ for the exclusive signed averages with respectively zero, one and two additional factors $p$. They are bounded by $M=\norm f_\infty$. Adding one actual prime acts by the convex combination of squares at $f$ and $(f-f(p\,\cdot))/2$ with weights $1-4r,4r$. The estimate
+\[
+ (1-4r)u^2+r(u-v)^2
+ \le (1-r)((1-r)u-rv)^2+r((1-r)v-rw)^2+8r^2 M^2
+\]
+follows by expansion. In fact the difference of the independent expression and the actual one is
+$r^2(3u^2+4uv-v^2-2vw)+r^3((v+w)^2-(u+v)^2)$,
+or, on keeping the two positive square remainders, it is
+$r^2[2u(u+v)-2v(v+w)]+r^2(1-r)(u+v)^2+r^3(v+w)^2$.
+Each bracketed product costs at most $4M^2$. Induction proves \eqref{eq:comp} because the half difference also has supremum at most $M$.
+
+Split the inner mean at $\log E/B=\theta$. On the low part, Cauchy--Schwarz supplies a factor $F_+(\theta)$. After squaring and integrating, a fixed output rectangle has positive probability at most $2U$, where $U=4\mu+B^{-80}$. To see this, one of $\log C_0/B,\log E/B$ must be at least $1/4$. Freeze the other factor, translate the log interval, divide the residue by that unit, and intersect with $[1/4,\infty)$. Apply the positive half of Lemma~\ref{lem:cell}.
+
+For the high part freeze $C_0$. Each translated rectangle cut at $\theta$ has signed mass bounded by $H=C\mu R^{-1/2}\theta^{-5/4}+B^{-80}$ by the same lemma. A second Cauchy--Schwarz inequality, now over the $N$ rectangles, gives
+\[
+ Q(f)\le
+ \left(4F_+(\theta)U+2NH^2+8\sum_p r_p^2\right)\sum_A f_A^2.
+\]
+Here $N\mu=|I|$, $\mu\ge B^{-3}$ for large $B$, and $\sum r_p^2\ll B^{-1000}$. Since $F_+(\theta)\le9 B^{-1/40}$ and $R^{-1}\theta^{-5/2}\ll B^{-3/4}\log B$, the coefficient is $O(\mu B^{-1/40})$. Taking the square root proves the result.
+\end{proof}
+
+\section{Keeping a large correlation}
+We give the transfer in detail because positivity of an unsigned graph estimate alone would lose the signs. Throughout the rest of this note, equation numbers prefixed by \D\ refer to the fixed preprint \cite{D}. Use its Section~3 weights $A,K$ and their untruncated versions $A_0,K_0$, its regularity grid and tolerance, and $T=\lfloor B^{0.32}\rfloor$. In particular $A$ selects rough squarefree divisors and $K$ uses only the divisibility data at $\setP$. We keep the regularity parameter $C_*$ sufficiently large and fixed until the final comparison.
+
+Suppose the assertion of Theorem~\ref{thm} fails. On a sequence $X\to\infty$ choose phases rotating the correlation to the positive axis, absorbed in $G$. Choose a fixed smooth $0\le\phi\le1$ supported inside $(1,2)$ so that the average of
+\[
+ Z_X(n)=\phi(n/X)\ind_{n\equiv r_0\bmod b}\Re(U(n)F(n+h))
+\]
+over $X<n\le2X$, with normalization $1/X$, is at least some $\kappa>0$. This costs only the two endpoint strips. Along this sequence take the limit in $X$ for each fixed $B$ before varying $B$.
+
+Choose $\rho_0,\psi$ as in \D, Section~4, and put
+\[
+ D_{B,h}(n)=\frac1B
+ \sum_{\substack{n=am\\n+h=c\ell}}
+ A(a)K(m)A(c)K(\ell)\rho_0(\log c/B)\psi(a/(Tc)).
+\]
+Only high-prime coordinates are needed. For large $B$, $h$ is invertible at each of them and $D_{B,h}(n)$ is the function in \D~(4.1) at $n/h$ in those coordinates. Dividing or multiplying a quotient by the unit $h$ preserves each divisibility test. The modulus $\prod_{p\in\setP}p^2$ suffices, as each selected divisor is squarefree. By \D, Lemma~4.1, the periodic mean $m_B$ is bounded below by $d_0>0$ independent of $C_*$ and bounded above by an absolute constant for the chosen smooth functions. The second moment is bounded in terms of $C_*$.
+
+For all sufficiently large $B$,
+\begin{equation}\label{eq:keep}
+ \limsup_X \frac1X\sum_n Z_X(n) D_{B,h}(n)\ \ge\ \kappa d_0/2.
+\end{equation}
+Indeed, from arbitrarily large exceptions choose any finite number $J$ with disjoint prime bands, taking each new lower threshold above the preceding upper one. The functions $L_B=1-D_{B,h}/m_B$ have mean zero and mutually coprime periods, so their pairwise products have mean zero. For all sufficiently large $X$ on the common sequence each exceptional band gives $\sum_n Z_X(n)L_B(n)/X\ge\kappa/3$. Squaring the sum over these $J$ bands and using Cauchy--Schwarz on the dyad gives
+$J^2\kappa^2/9\le O_{C_*}(J)$ after letting $X\to\infty$, a contradiction for large $J$. This step needs no convergence of the observation maps.
+
+Multiply the complex weighted average by $B$ and call it $I_1$. Expand the divisor sum. For a residue $r\bmod b$ let $P_r(a)=\ind_{ar\equiv r_0\bmod b}$ and put
+\begin{align*}
+ I_{2,r}=\frac1X\sum_c\rho_0(\log c/B)A(c)\sum_m K(m)
+ \Bigg|&\sum_{\substack{a\\c\mid am+h}} A(a)K((am+h)/c)
+ \psi(a/(Tc))\\
+ &\qquad{}\cdot\phi(am/X) P_r(a)\alpha(a) F(am+h)\Bigg|^2 .
+\end{align*}
+In $I_1$ use \eqref{eq:scale} to take $U(m)$ outside the inner sum and set $r=m\bmod b$. Apply Cauchy--Schwarz in $(c,m)$, then relax the restriction on $m$ in each nonnegative square. This gives
+\[
+ |I_1|^2\le V_{B,X}\sum_{r\bmod b}I_{2,r},\qquad
+ \limsup_X V_{B,X}\ll B/T.
+\]
+Here $V_{B,X}=X^{-1}\sum_c \rho_0(\log c/B) A(c)\sum_{m\asymp X/(Tc)}K(m)$ with the support interval of \D, Proposition~4.5. Its estimate there is independent of $C_*$, $h$ and the labels. The diagonal in each square is at most a fixed multiple of $\sup_{a,\ell}A(a)K(\ell)$ on the coefficient support times $B\sum_n\phi(n/X)D_{B,h}(n)/X$. The supremum is $o(T)$ by the same total-count cutoff as in that proposition. By \eqref{eq:keep} we obtain
+\begin{equation}\label{eq:large}
+ \liminf_{B\to\infty}\limsup_X
+  \sum_{r\bmod b}\frac{I_{2,r}^{\rm off}}{BT}\ \ge c_0>0,
+\end{equation}
+where $c_0$ is independent of $C_*$. The inner limit superior is sufficient throughout.
+
+\section{Where the sign goes}
+For an ordered pair of distinct coefficients $a,a'$ with the first factor conjugated, put $\ell_a=(am+h)/c$, $\ell_{a'}=(a'm+h)/c$. Since $(c,h)=1$, the two congruences make $m$ a unit modulo $c$, so
+\[
+ a-a'=kc,\quad 0<|k|\le T,\qquad
+ u=a'\ell_a,\quad u+kh=a\ell_{a'}.
+\]
+The coefficients $a,a',c$ are pairwise coprime since $a,a'$ are rough, coprime to $c$, and $|k|<P_0$. Conversely $a'\mid u$ and $a\mid u+kh$ give an integer $m=(c(u/a')-h)/a$ because $(a,k)=1$. The compact supports guarantee positivity for large $X$. By \eqref{eq:scale},
+\begin{align}
+ \overline{\alpha(a)F(am+h)}\alpha(a')F(a'm+h)
+ &=\lam(aa')\overline{F(u)}F(u+kh). \label{eq:mark}
+\end{align}
+In fact removing $c$ cancels $\overline{\beta(c)}\beta(c)$ and inserting $a',a$ leaves $\overline{\alpha(a)\beta(a)}\alpha(a')\beta(a')$.
+The progression therefore gives the real mark
+\[
+ \sigma_r(a)=P_r(a)\lam(a)
+\]
+at each of the two chosen divisors. It is important to keep this mark inside the sum over representations of an edge.
+
+Set $s=u/(TX)$ and
+$\Psi_s(v,w)=\psi(v)\psi(w)\phi(s/v)\phi(s/w)$.
+The new smooth arguments equal $a'm/X+a'h/(aX)$ and $am/X+h/X$. For fixed $B$ the finite coefficient sums allow errors $O_{B,h}(1/X)$ after averaging. Thus the normalized off-diagonal energy for $r$ is, up to $o_X(1)$,
+\[
+ \frac1{TX}\sum_u\sum_{0<|k|\le T}
+ \overline{F(u)}F(u+kh)\,
+ \mathcal K_k^{(r)}(u/h,u/(TX)).
+\]
+The kernel is precisely the sum in \D~(5.2) with each term multiplied by $\sigma_r(a)\sigma_r(a')$. In particular the third quotient in high-prime coordinates is $(c((u/h)/a')-1)/a=m/h$. Its weight is $K(m)$.
+
+Fix $0<\eta<1$ and $M=\lceil C_6 T\rceil$, $C_6>1$. Average over representations $u=n+vh$ with $1\le v,v+k\le M$ and $\eta T\le|k|\le T$, using $1/M$ as normalization. Short lags cost $O(\eta)+o_B(1)$ and the omitted fraction $|k|/M$ costs $O(C_6^{-1})$ in the inner limit superior. Both bounds follow from the unsigned majorant in \D, Lemma~5.1, and the bounded mean of its factor $\Sigma(k)$. Freeze $s=n/(TX)$ at cost $o_X(1)$ for fixed parameters. The residue coordinates become $n/h+v$, exactly the consecutive-site law. The scale remains $n/(TX)$, so no factor $h$ occurs.
+
+For an $M$ by $M$ matrix $D'$ write
+$\norm{D'}_\square=M^{-1}\max_{\epsilon,\epsilon'\in\{\pm1\}^M}|\sum D'_{vw}\epsilon_v\epsilon'_w|$.
+Complex labels of modulus at most one cost at most $4\norm{D'}_\square$. This is a deterministic bound for any labels, including those depending on the entire matrix. With $s$ in a fixed compact interval, the cut maximum is continuous in $s$ and depends on finitely many high-prime residues. Progression counting and Riemann sums reduce the energy bound to a fixed multiple of the supremum over $s$ of the Haar expected cut norm.
+
+\section{From marked representations to sampled sites}
+Denote the unsigned independent-site kernel of \D~(5.8) by $\mathcal L$. Define $\mathcal L^{(r)}$ by inserting $\sigma_r(a)\sigma_r(a')$ on each candidate in that formula. It is real, symmetric, and $|\mathcal L^{(r)}|\le\mathcal L$. The following three steps describe exactly which parts of \cite{D} are used.
+
+\subsection*{Auxiliary residues}
+The proof of \D, Proposition~5.3, gives, uniformly in the scale parameter,
+\begin{equation}\label{eq:couple}
+ \E_{\rm Haar}\norm{\mathcal K^{(r)}}_\square
+ \le \E_{\rm independent}\norm{\mathcal L^{(r)}}_\square+o(1).
+\end{equation}
+Here the left matrix uses entry $\mathcal K^{(r)}_{w-v}(n/h+v,s)$ on allowed pairs, zero elsewhere. To justify the marked version, expose exactly the same unmarked candidates as in that proof. The site coupling, the exclusions of coincident rational roots and forced hits, and the coupling of the remaining auxiliary prime tests all use the unmarked coefficients. On failure, absolute values are bounded by the same polynomial mass. On success and conditional on the sites, each unordered candidate has a deterministic mark of modulus at most one. The independent auxiliary weights have marked expectation giving $\mathcal L^{(r)}$. The variance for two fixed cut signs is bounded by
+$O(B^{-0.07}\sum_{v,w}\mathcal L_{vw})$ because the original nonnegative weight is at most $B^{-0.07}$. The sum here is \emph{unsigned}. Bernstein's inequality and the union over $2^{2M}$ signs give the same bound as \D~(5.12). Its expectation tends to zero by \D, Lemma~5.2.
+
+\subsection*{Integral tests}
+Take any real functions $g_v,g'_w$ of a single site with absolute values at most one, varying freely with position and $B$. We claim
+\begin{equation}\label{eq:integrated}
+ \frac1M\sum_{v,w}\ab{\E\big[\mathcal L^{(r)}_{vw}(S_v,S_w;s)
+                    g_v(S_v)g'_w(S_w)\big]}
+ \le C_1 e^{-c_1 C_*}+o(1)
+\end{equation}
+for constants independent of $\eta,C_6,C_*$. Fix $k=w-v\in[\eta T,T]$. The opposite orientation is identical after exchanging tests. Put
+$\gamma_g(n)=\E[g(S)\ind_{\{a_S^{\rm split}=n\}}]$ using the site and its fair split. Removal of regularity restrictions and pairwise gcd restrictions as in \D, Lemma~8.1, costs
+\[
+ O\left(\frac{\Sigma(k)}T(\rho_B+e^{-c_1 C_*})+B^{-998}\right),
+ \qquad \rho_B\longrightarrow0 .
+\]
+Indeed the estimates there replace the integrand by a nonnegative envelope before bounding the omitted mass. The remaining expression is \D~(8.2) with its two split masses replaced by $\sigma_r\gamma_g$ and $\sigma_r\gamma_{g'}$, respectively. Explicitly, writing $k_B$ for the same scalar as in that equation, it is
+\[
+ k_B B\sum_{a-a'=kc}
+ \sigma_r(a')\gamma_g(a')\,\sigma_r(a)\gamma_{g'}(a)\,
+ A_0(c)\rho_0(\log c/B)\Psi_s(a/(Tc),a'/(Tc)).
+\]
+
+Use the dyadic boxes $c\asymp Y$, $a,a'\asymp TY$ and smooth separation of \D, Section~8.2. Both endpoint masses are dominated by $\nu_{1/2}$, so their Fourier sums still satisfy \D~(8.3)--(8.4) by Parseval and absolute values. The third sum, involving $A_0$, is unchanged. In particular the total costs of minor arcs, denominators $q>B^{0.4}$ and the approximation error on major arcs are at most
+\[
+ T^{-1}\big(B^{-1/4+o(1)}+B^{-0.15+o(1)}+B^{-49.75+o(1)}\big).
+\]
+For the remaining terms \D~(8.7) reads, for each separated box,
+\[
+ \frac{k_BB}k\sum_{q\le Q}\frac{\mu_{\rm Mob}(q)}{\varphi(q)}
+ \sum_{\substack{\ell\bmod d\\(\ell,q)=1}}
+ \int_{\RR}\widehat w_{3,B,Y}(\xi)
+ S_1\left(\frac\ell d+\frac{\xi}{kY}\right)
+ S_2\left(-\frac\ell d-\frac{\xi}{kY}\right)d\xi ,
+ \quad d=kq,\quad Q=B^{0.4},
+\]
+where $S_1,S_2$ contain the marks and $\mu_{\rm Mob}$ is the M\"obius function. The transforms have the same uniform Schwartz bounds, with the same summable smooth losses as in \cite{D}.
+
+For the progression use $d'=\operatorname{lcm}(d,b)\le bB^{0.72}\le B$ for large $B$. The map $\ell\mapsto(d'/d)\ell$ embeds residues modulo $d$ as distinct frequencies modulo $d'$. At the first endpoint the histogram in \D~(8.8) becomes
+\[
+ V(x,z)=P_r(z)\,(U_{d'}^\lam g)(x,z),
+ \qquad z\in\mathcal R_{d'} .
+\]
+Indeed the progression depends only on the residue, and the split sign is part of the measure. The second endpoint has the same formula with $g'$. Theorem~\ref{thm:split} bounds both global norms by $O(B^{-1/80})$.
+
+Here is the cost of replacing and estimating the two factors. Let $I_Y$ include all cells meeting the log support, of length $O(1/B)$ with bounded overlap over dyadic $Y$. For an endpoint test $W(x)$ on this support, Parseval on the full residue group, extending vectors by zero off units, gives
+\begin{align*}
+ &\sum_{t\bmod d'}\left|\frac1{\varphi(d')}\sum_{z\in\mathcal R_{d'}}
+   e^{2\pi itz/d'}\int_{I_Y}V(x,z)W(x)\,dx\right|^2\\
+ &\qquad\le\frac{d'}{\varphi(d')}|I_Y|\norm W_\infty^2
+          \norm V_{L^2(I_Y\times\mathcal R_{d'})}^2 .
+\end{align*}
+Restricting the sum to the lifted frequencies can only decrease it. For the histogram error use the same inequality with the unsigned density $U_{d'}1$ of \D, Proposition~7.1, in place of $V$ and the oscillation $O_\eta((1+|\xi|)B\delta)$ in place of $\norm W_\infty$. This follows by subtracting the cell average from the value at the actual product, retaining the residue exactly. The unsigned density has bounded global $L^2$ norm. It also bounds the unreplaced factor using the supremum of $W$.
+
+Apply Cauchy--Schwarz first over frequencies and then over boxes, using bounded overlap. The factor $|I_Y|$ cancels $B$ in the prefactor. The Schwartz moments absorb $1+|\xi|$. Consequently the sum of the absolute bounds for the two replacement errors and the remaining product, after summing over boxes, is
+\[
+ \ll_{\eta,b}
+ \frac1k\sum_{q\le Q}\frac{1}{\varphi(q)}
+   \frac{kq}{\varphi(kq)}\left(B\delta+B^{-1/40}\right)
+ \ll_{\eta,b}\frac{\log(2Q)}{\varphi(k)}\left(B\delta+B^{-1/40}\right)
+ =o(1/T).
+\]
+We used $d'/\varphi(d')\le b\,d/\varphi(d)$, \D~(8.11), and $k/\varphi(k)=B^{o(1)}$. This treats the full product directly. Summing over the allowed lags, using the bounded mean of $\Sigma$, proves \eqref{eq:integrated}.
+
+\subsection*{Adaptive tests and conclusion}
+Apply the proof of \D, Proposition~9.1, with error kernel $\mathcal L^{(r)}$, target zero and envelope $\mathcal L$. Its integral hypothesis follows from \eqref{eq:integrated}. The nonnegative symmetric envelope has conditional expected row sum $O(1)$ for every row type by \D, Lemma~5.2, and $\sum_w \E\mathcal L_{vw}^2\ll B^{-0.21}$ by \D, Proposition~6.1. The latter is integrated over the row type. These are the two moment assumptions in the sampling proof. Conditioning on selected columns fixes the marks as functions of the remaining single-site input, as required by the integral test. For each fixed $\epsilon_2>0$ we thus obtain
+\[
+ \E_{\rm independent}\norm{\mathcal L^{(r)}}_\square
+ \le C_1 e^{-c_1 C_*}+\epsilon_2+o(1).
+\]
+Combining this with \eqref{eq:couple} and the block bound makes the left side of \eqref{eq:large} at most a fixed multiple, depending on $b$ and the smooth functions, of
+$e^{-c_1 C_*}+\eta+C_6^{-1}+\epsilon_2$. Choose $C_*$ sufficiently large, then $\eta$ small, $C_6$ large and $\epsilon_2$ small. All are fixed before taking either limit. This contradicts \eqref{eq:large} and completes the proposed proof.
+
+\section{Verification boundary}
+The \href{\repo/tree/ab7ea329b3377718983cce044e836d0fe96b9e49}{pinned Lean project} uses Lean 4.37.0-rc2. The following links refer to the proofs at that revision.
+\begin{itemize}
+\item \file{Insert}, \file{Renewal}, \file{Positive} and \file{Signed} give the insertion argument and the two power comparisons. The finite signed measure is a sum over subsets.
+\item \file{Kernel}, \file{OneStep}, \file{Iteration}, \file{Levels}, \file{AllCells} and \file{ProductLaw} give the cell estimate, including singleton intervals, arbitrary endpoint conventions and identification with the arithmetic product. The formal signed statement permits the full range $[\theta,4]$.
+\item \file{Comparison}, \file{Low}, \file{High}, \file{Channel} and \file{SignedOperator} prove the real adjoint inequality for disjoint left-open, right-closed cells, with lower endpoint at least $1/2$, upper endpoint at most $4$, width at most $\delta$, $\mu\ge B^{-3}$ and $N\mu\le4$. Its coefficient is $(181+8(C+1)^2)\mu B^{-1/40}$. For \D, cells touched by support lie strictly inside the output interval. For a general endpoint convention the finite-support perturbation argument above also applies directly in the written proof.
+\item The comparison statements use an explicit prime progression estimate. The \href{\repo/blob/ab7ea329b3377718983cce044e836d0fe96b9e49/scripts/siegel/LocalTheorem.lean.in}{separate application} supplies it from the \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Jacobsthal/Sieve/ResidueSqrtSplit.lean}{OpenAI Siegel--Walfisz development}, with a source adaptation for this toolchain. The two resulting Lean theorems have no progression premise.
+\item \file{Orthogonal}, \file{Rough}, \file{LargeShift} and \file{Phases} check finite parts of the transfer, including the scaled phase identity. The periodic limiting arguments, signed changes to Sections 5, 8 and 9 of \D, and their assembly into Theorem~\ref{thm} require mathematical review. No formal verification of these global steps is claimed.
+\end{itemize}
+
+The argument concerns an absolute error on a full dyad. It leaves open the power saving needed for the shrinking populations of \cite{P} and the treatment of two signs without the arbitrary twist. This is a proposed extension for review, separate from any revision of the paper.
+
+\begin{thebibliography}{D}
+\bibitem[P]{P} Brice Pouly, \emph{Joint cofactor signs in prime-factor windows on consecutive integers}, Appendix B, Question B.2. \href{https://doi.org/10.5281/zenodo.24578855}{Zenodo 24578855}.
+\bibitem[D]{D} OpenAI, \emph{The joint Dickman law for consecutive integers}.
+\href{https://doi.org/10.83295/e4h3-z35b}{DOI 10.83295/e4h3-z35b}.
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf}{Fixed PDF}.
+Proof locations in the source include
+\refd{arithmetic}, \refd{amplification}, \refd{graph}, \refd{moments}, \refd{channels}, \refd{kernel} and \refd{sampling}.
+\end{thebibliography}
+\end{document}

@@ -4,6 +4,8 @@ A Lean 4.37.0-rc2 formalization for Brice Pouly's [Zenodo paper](https://doi.org
 
 ## Main results here
 
+A [nine-page research note](docs/two-rough-parts.pdf) with [TeX source](docs/two-rough-parts.tex) proposes an affirmative answer to Question B.2 for every fixed positive shift and every fixed progression. It distinguishes the Lean results from the written transfer through the joint Dickman argument. That transfer needs independent review.
+
 * **Appendix B.** A signed renewal inequality, a uniform estimate on every translated and truncated log and residue interval, and decay of the full signed fair-split operator, including its residue-constant modes. The [main comparison](Challenge.lean) states the progression input explicitly. A [separate Lean build](scripts/siegel/README.md) proves that input and the two resulting unconditional statements on the same toolchain. The full dyadic question requires further arguments outside Lean.
 * **Disclosure.** For a real sign matrix with $K$ columns the exact loss in going from sign tests to total absolute mass is $K/\mathbb E|S_K|$, with $S_K$ a simple symmetric walk. The code proves this sharp finite factor, its $\sqrt{2K}$ upper bound, and exact decoding with both labels under the product threshold.
 * **Prime marks and messages.** [Eight affine masks](docs/masks.md) recover the degree-three extraction, at optimal coefficient cost in the affine class. A finite stochastic message has an exact score loss controlled by the mixing of opposite signs. A single bit achieves zero loss.
